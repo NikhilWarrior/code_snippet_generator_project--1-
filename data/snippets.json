@@ -1,0 +1,20 @@
+{
+    "add two numbers": "def add(a, b):\n    return a + b",
+    "print hello world": "print('Hello, World!')",
+    "for loop": "for i in range(10):\n    print(i)",
+    "factorial function": "def factorial(n):\n    return 1 if n == 0 else n * factorial(n-1)",
+    "file read": "with open('file.txt', 'r') as f:\n    content = f.read()\n    print(content)",
+    "sub two numbers": "def subtract(a, b):\n    return a - b",
+    "reverse string": "def reverse_string(s):\n    return s[::-1]",
+    "prime number check": "def is_prime(n):\n    if n <= 1:\n        return False\n    for i in range(2, int(n**0.5) + 1):\n        if n % i == 0:\n            return False\n    return True",
+    "swap variables": "a, b = b, a",
+    "fibonacci sequence": "def fibonacci(n):\n    fib_seq = [0, 1]\n    for i in range(2, n):\n        fib_seq.append(fib_seq[-1] + fib_seq[-2])\n    return fib_seq[:n]",
+    "list comprehension": "squares = [x**2 for x in range(10)]",
+    "dictionary iteration": "my_dict = {'a': 1, 'b': 2, 'c': 3}\nfor key, value in my_dict.items():\n    print(f'{key}: {value}')",
+    "multiply two numbers": "def multiply(a, b):\n    return a * b",
+    "check even number": "def is_even(n):\n    return n % 2 == 0",
+    "merge two lists": "def merge_lists(list1, list2):\n    return list1 + list2",
+    "calculate power": "def power(base, exp):\n    return base ** exp",
+    "string to uppercase": "def to_uppercase(s):\n    return s.upper()"
+}
+
